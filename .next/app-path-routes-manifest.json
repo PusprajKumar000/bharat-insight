@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/ai/chat/route": "/api/ai/chat",
+  "/dashboard/explorer/page": "/dashboard/explorer",
+  "/dashboard/insights/page": "/dashboard/insights",
+  "/dashboard/page": "/dashboard",
+  "/dashboard/settings/page": "/dashboard/settings",
+  "/login/page": "/login",
+  "/page": "/",
+  "/signup/page": "/signup"
+}
