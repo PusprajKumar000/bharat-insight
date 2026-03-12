@@ -3,6 +3,7 @@ import { Hero } from '@/components/landing/Hero';
 import { Stats } from '@/components/landing/Stats';
 import { BentoGrid } from '@/components/landing/BentoGrid';
 import { HowItWorks } from '@/components/landing/HowItWorks';
+import { Pricing } from '@/components/landing/Pricing';
 import { CTA } from '@/components/landing/CTA';
 import { Footer } from '@/components/landing/Footer';
 
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Stats />
       <BentoGrid />
       <HowItWorks />
+      <Pricing />
       <CTA />
       <Footer />
     </main>

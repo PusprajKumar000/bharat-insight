@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/Button';
-import { ShieldCheck, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 const barData = [
   { state: 'MH', value: 85 },
@@ -20,13 +20,15 @@ function AnimatedChart() {
   return (
     <div className="flex items-end gap-2 h-48 px-4">
       {barData.map((item, i) => (
-        <div key={item.state} className="flex flex-col items-center gap-1 flex-1">
-          <motion.div
-            initial={{ height: 0 }}
-            animate={{ height: `${item.value}%` }}
-            transition={{ duration: 0.8, delay: i * 0.1, ease: 'easeOut' }}
-            className="w-full rounded-t-md bg-linear-to-t from-purple-600 to-cyan-500 min-w-5"
-          />
+        <div key={item.state} className="flex flex-col items-center gap-1 flex-1 h-full">
+          <div className="w-full h-full flex items-end">
+            <motion.div
+              initial={{ height: 0 }}
+              animate={{ height: `${item.value}%` }}
+              transition={{ duration: 0.8, delay: i * 0.1, ease: 'easeOut' }}
+              className="w-full rounded-t-md bg-linear-to-t from-purple-600 to-cyan-500 min-w-5"
+            />
+          </div>
           <span className="text-[10px] text-zinc-500">{item.state}</span>
         </div>
       ))}
@@ -72,9 +74,9 @@ export function Hero() {
               Explore Dashboard <ArrowRight size={18} />
             </Button>
           </Link>
-          <Link href="/login">
+          <Link href="#pricing">
             <Button variant="outline" size="lg">
-              <ShieldCheck size={18} /> Admin Login
+              View Pricing
             </Button>
           </Link>
         </motion.div>
